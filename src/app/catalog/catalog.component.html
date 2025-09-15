@@ -1,0 +1,14 @@
+<ul>
+    <!--@for (currentBook of books; track currentBook.id ) {using observables -->
+    @for (currentBook of books$ | async; track currentBook.id ) { <!-- //using declarative approach and also for observables with async pipe) -->
+    <!--@for (currentBook of books() ; track currentBook.id ) { // using signals -->
+    <li>
+        <bsp-book-details [bookDetails]="currentBook" />
+    </li>
+    }
+</ul>
+@if (errorMessage !=''){
+<div class="alert alert-danger">
+    {{errorMessage}}
+</div>
+}

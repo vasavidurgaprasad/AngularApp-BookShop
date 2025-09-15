@@ -1,0 +1,322 @@
+[
+  {
+    "id":1,
+    "title": "Business As Unusual",
+    "author": "Jack Uldrich",
+    "description": "A futurist’s bold guide to thriving in a rapidly changing world through awareness, humility, and action.",
+    "price": 11.99,
+    "discount":0.2,
+    "category": "Business",
+    "coverImage": "BusinessAsUnusual.jpg"
+  },
+  {
+    "id":2,
+    "title": "The One Minute Entrepreneur",
+    "author": "Ken Blanchard, Don Hutson & Ethan Willis",
+    "description": "An inspiring story packed with timeless lessons on building and sustaining a successful business.",
+    "price": 9.99,
+    "discount":0,
+    "category": "Business",
+    "coverImage": "TheOneMinuteEntrepreneur.jpg"
+  },
+  {
+    "id":3,
+    "title": "Business Made Simple",
+    "author": "Donald Miller",
+    "description": "A 60-day guide to mastering the fundamentals of business, from leadership to marketing.",
+    "price": 12.89,
+    "discount":0.3,
+    "category": "Business",
+    "coverImage": "Business Made Simple.jpg"
+  },
+  {
+    "id":4,
+    "title": "An Insider’s Guide to Business",
+    "author": "Roger Martin",
+    "description": "A no-nonsense playbook for starting, staffing, and scaling a business with real-world strategies.",
+    "price": 14.95,
+    "discount":0.1,
+    "category": "Business",
+    "coverImage": "An Insider’s Guide to Business.jpg"
+  },
+  {
+    "id":5,
+    "title": "Thoughts of Dog 2025 Planner",
+    "author": "Matt Nelson",
+    "description": "A charming, pup-inspired planner filled with humor, love, and tail-wagging wisdom.",
+    "price": 17.99,
+    "discount":0,
+    "category": "Calendars",
+    "coverImage": "Thoughts of Dog 2025 Planner.jpg"
+  },
+  {
+    "id":6,
+    "title": "Perfectly Painted 2025 Monthly Planner",
+    "author": "Willow Creek Press",
+    "description": "A beautifully illustrated monthly planner to keep your year organized and inspired.",
+    "price": 14.99,
+    "discount":0.2,
+    "category": "Calendars",
+    "coverImage": "Perfectly Painted 2025 Monthly Planner.jpg"
+  },
+  {
+    "id":7,
+    "title": "I Am My Own Kind of Beautiful 2025–2026 Planner",
+    "author": "Kate Allan",
+    "description": "A colorful, uplifting planner with adorable animals and empowering messages.",
+    "price": 18.99,
+    "discount":0.3,
+    "category": "Calendars",
+    "coverImage": "I Am My Own Kind of Beautiful 2025–2026 Planner.jpg"
+  },
+  {
+    "id":8,
+    "title": "Life Hacks 2025 Day-to-Day Calendar",
+    "author": "Keith Bradford",
+    "description": "A daily dose of clever tips and tricks to make life smoother and smarter.",
+    "price": 16.99,
+    "discount":0.24,
+    "category": "Calendars",
+    "coverImage": "Life Hacks 2025 Day-to-Day Calendar.jpg"
+  },
+  {
+    "id":9,
+    "title": "Fourth Wing",
+    "author": "Rebecca Yarros",
+    "description": "A fiery romantasy set in a brutal war college for dragon riders.",
+    "price": 14.99,
+    "discount":0,
+    "category": "Science Fiction & Fantasy",
+    "coverImage": "Fourth Wing.jpg"
+  },
+  {
+    "id":10,
+    "title": "Iron Flame",
+    "author": "Rebecca Yarros",
+    "description": "The sequel to Fourth Wing, raising the stakes with more dragons, secrets, and betrayal.",
+    "price": 14.99,
+    "discount":0.3,
+    "category": "Science Fiction & Fantasy",
+    "coverImage": "Iron Flame.jpg"
+  },
+  {
+    "id":11,
+    "title": "Onyx Storm",
+    "author": "Rebecca Yarros",
+    "description": "Book 3 in the Empyrean series, continuing the high-stakes fantasy saga.",
+    "price": 14.99,
+    "discount":0.23,
+    "category": "Science Fiction & Fantasy",
+    "coverImage": "Onyx Storm.jpg"
+  },
+  {
+    "id":12,
+    "title": "Spark of the Everflame",
+    "author": "Penn Cole",
+    "description": "A dark fantasy adventure filled with curses, magic, and destiny.",
+    "price": 4.99,
+    "discount":0.15,
+    "category": "Science Fiction & Fantasy",
+    "coverImage": "Spark of the Everflame.jpg"
+  },
+  {
+    "id":13,
+    "title": "The Housemaid",
+    "author": "Freida McFadden",
+    "description": "A psychological thriller with jaw-dropping twists about a maid with secrets of her own.",
+    "price": 3.99,
+    "discount":0.12,
+    "category": "Mystery, Thriller & Suspense",
+    "coverImage": "The Housemaid.jpg"
+  },
+  {
+    "id":14,
+    "title": "The Housemaid’s Secret",
+    "author": "Freida McFadden",
+    "description": "The chilling sequel where new employers hide even darker secrets.",
+    "price": 4.99,
+    "discount":0.2,
+    "category": "Mystery, Thriller & Suspense",
+    "coverImage": "The Housemaid’s Secret.jpg"
+  },
+  {
+    "id":15,
+    "title": "The Housemaid Is Watching",
+    "author": "Freida McFadden",
+    "description": "A gripping continuation in the Housemaid series with more suspense and betrayal.",
+    "price": 5.99,
+    "discount":0,
+    "category": "Mystery, Thriller & Suspense",
+    "coverImage": "The Housemaid Is Watching.jpg"
+  },
+  {
+    "id":16,
+    "title": "The God of the Woods",
+    "author": "Liz Moore",
+    "description": "A haunting mystery of two siblings who vanish from a summer camp 16 years apart.",
+    "price": 14.99,
+    "discount":0.43,
+    "category": "Mystery, Thriller & Suspense",
+    "coverImage": "The God of the Woods.jpg"
+  },
+  {
+    "id":17,
+    "title": "Wide Awake",
+    "author": "Jon Grinspan",
+    "description": "The story of the Wide Awakes, a youth movement that helped elect Lincoln and spark the Civil War.",
+    "price": 28.00,
+    "discount":0.22,
+    "category": "History",
+    "coverImage": "Wide Awake.jpg"
+  },
+  {
+    "id":18,
+    "title": "The Barn",
+    "author": "Susan Carol Hauser",
+    "description": "A poetic and historical exploration of barns and rural life in America.",
+    "price": 24.00,
+    "discount":0.15,
+    "category": "History",
+    "coverImage": "The Barn.jpg"
+  },
+  {
+    "id":19,
+    "title": "Eden Undone",
+    "author": "Anna Lindsay",
+    "description": "A reexamination of the Garden of Eden story through a feminist and historical lens.",
+    "price": 26.00,
+    "discount":0.25,
+    "category": "History",
+    "coverImage": "Eden Undone.jpg"
+  },
+  {
+    "id":20,
+    "title": "The Wide Wide Sea",
+    "author": "Hampton Sides",
+    "description": "A sweeping narrative of Captain Cook’s final voyage and its impact on global history.",
+    "price": 32.00,
+    "discount":0,
+    "category": "History",
+    "coverImage": "The Wide Wide Sea.jpg"
+  },
+  {
+    "id":21,
+    "title": "Kindness Is My Superpower",
+    "author": "Alicia Ortego",
+    "description": "A heartwarming tale that teaches empathy, compassion, and the power of being kind.",
+    "price": 5.75,
+    "discount":0.2,
+    "category": "Children's Books",
+    "coverImage": "Kindness Is My Superpower.jpg"
+  },
+  {
+    "id":22,
+    "title": "What If We Were All the Same?",
+    "author": "C.M. Harris",
+    "description": "A rhyming picture book celebrating diversity and acceptance.",
+    "price": 12.99,
+    "discount":0.1,
+    "category": "Children's Books",
+    "coverImage": "What If We Were All the Same.jpg"
+  },
+  {
+    "id":23,
+    "title": "Because of an Acorn",
+    "author": "Lola M. Schaefer",
+    "description": "A poetic journey through nature’s interconnectedness, starting with a single acorn.",
+    "price": 12.89,
+    "discount":0.25,
+    "category": "Children's Books",
+    "coverImage": "Because of an Acorn.jpg"
+  },
+  {
+    "id":24,
+    "title": "The Secret Lake",
+    "author": "Karen Inglis",
+    "description": "A time-travel mystery adventure that’s captivated over half a million young readers.",
+    "price": 8.99,
+    "discount":0,
+    "category": "Children's Books",
+    "coverImage": "The Secret Lake.jpg"
+  },
+  {
+    "id":25,
+    "title": "How to Draw Everything",
+    "author": "Emma Greene",
+    "description": "A fun, beginner-friendly guide with 300 adorable drawings—from animals to food.",
+    "price": 3.18,
+    "discount":0,
+    "category": "Arts & Photography",
+    "coverImage": "How to Draw Everything.jpg"
+  },
+  {
+    "id":26,
+    "title": "Little Corner: Cozy Spaces Coloring Book",
+    "author": "Coco Wyo",
+    "description": "A relaxing coloring book filled with hygge-inspired illustrations for teens and adults.",
+    "price": 2.30,
+    "discount":0.1,
+    "category": "Arts & Photography",
+    "coverImage": "Little Corner Cozy Spaces Coloring.jpg"
+  },
+  {
+    "id":27,
+    "title": "Learn to Watercolor",
+    "author": "Lacey Walker",
+    "description": "A step-by-step watercolor guide with pre-sketched pages—perfect for beginners.",
+    "price": 15.54,
+    "discount":0.4,
+    "category": "Arts & Photography",
+    "coverImage": "Learn to Watercolor.jpg"
+  },
+  {
+    "id":28,
+    "title": "The Creative Act: A Way of Being",
+    "author": "Rick Rubin",
+    "description": "A philosophical and artistic exploration of creativity by the legendary music producer.",
+    "price": 17.72,
+    "discount":0.3,
+    "category": "Arts & Photography",
+    "coverImage": "The Creative Act - A Way of Being.jpg"
+  },
+  {
+    "id":29,
+    "title": "Steve Jobs",
+    "author": "Walter Isaacson",
+    "description": "A riveting portrait of the visionary who revolutionized six industries.",
+    "price": 20.00,
+    "discount":0.25,
+    "category": "Biographies",
+    "coverImage": "SteveJobs.jpg"
+  },
+  {
+    "id":30,
+    "title": "Abraham Lincoln",
+    "author": "Wilbur Fisk Gordy",
+    "description": "A concise yet powerful look at the life of the president Abraham Lincoln.",
+    "price": 15.99,
+    "discount":0.5,
+    "category": "Biographies",
+    "coverImage": "AbrahamLincoln.jpg"
+  },
+  {
+    "id":31,
+    "title": "Boone: A Biography",
+    "author": "Robert Morgan",
+    "description": "An epic retelling of Daniel Boone’s life and his role in shaping early America.",
+    "price": 12.32,
+    "discount":0.1,
+    "category": "Biographies",
+    "coverImage": "Boone-ABiography.jpg"
+  },
+  {
+    "id":32,
+    "title": "Jimmy Stewart: A Biography",
+    "author": "Marc Eliot",
+    "description": "An intimate portrait of the beloved actor and his remarkable life on and off screen.",
+    "price": 14.55,
+    "discount":0.6,
+    "category": "Biographies",
+    "coverImage": "JimmyStewart-ABiography.jpg"
+  }
+]

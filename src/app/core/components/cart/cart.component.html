@@ -1,0 +1,10 @@
+  <h1 class="header">Your Cart</h1>
+  <ul class="cart">
+    @for(currentBook of cartItems(); track currentBook.id){
+    <li class="cart-item" >
+      <bsp-cart-item [bookDetails]="currentBook"></bsp-cart-item>
+    </li>
+    }
+  </ul>
+  <div class="total">Total: {{ cartTotal | currency }}</div> 
+

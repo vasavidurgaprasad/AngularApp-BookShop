@@ -1,0 +1,20 @@
+<div class="details">
+    <img [src]="getImageUrl(bookDetails())" [alt]="bookDetails().title" />
+    <div>
+        <h2>{{bookDetails().title}}</h2>
+        <p>{{bookDetails().description}}</p>
+        <p>Author: {{bookDetails().author}}</p>
+        <p>Category: {{bookDetails().category}}</p>
+        <p>Available Inventory: {{availableInventory()}}</p>
+    </div>
+</div>
+<div class="price">
+    <p [ngStyle]="{ color: bookDetails().discount > 0 ? 'green' : ''}"
+        [ngClass]="{strikethrough: bookDetails().discount > 0}"
+         >{{bookDetails().price | currency}}</p>
+    @if(bookDetails().discount>0){
+    <p>{{bookDetails().price * (1-bookDetails().discount) | currency}}</p>
+    }
+    
+    <button class="cta" (click)="addToCart($event)">Buy</button>
+</div>

@@ -1,0 +1,111 @@
+<div class="content">
+    <h1 class="header">
+        Edit Contact
+    </h1><!-- When the form is submitted Angular adds a class: ngSubmitted to the form element-->
+    <form (ngSubmit)="saveCustomer()" #customerEditForm="ngForm">
+        <!-- saveCustomer(customerEditForm) to save the customer data using formControl-->
+        <section>
+            <nav>Name/Info</nav>
+            <div>
+                <input type="hidden" [ngModel]="customer().id" name="id_edit" />
+                <input placeholder="First Name" [(ngModel)]="customer().firstName" name="firstName_edit" required minlength="3" #firstName="ngModel" [class.error]="firstName.invalid && firstName.touched"/>
+                <em>
+                    @if (firstName.errors?.['required'] && firstName.touched) {
+                    Please enter a first name
+                    }
+                </em>
+                <em>
+                    @if (firstName.errors?.['minlength'] && firstName.touched) {
+                    First name must be at least 3 characters long
+                    }
+                </em>
+                <input placeholder="Last Name" [(ngModel)]="customer().lastName" name="lastName_edit" />
+                <input type="date" placeholder="Date of Birth" [(ngModel)]="customer().dateOfBirth" name="dateOfBirth_edit" />
+                <input placeholder="Favorites Ranking" [(ngModel)]="customer().favoritesRanking"
+                    name="favoritesRanking_edit" />
+                <input placeholder="Email" [(ngModel)]="customer().email" name="email_edit" required #email="ngModel"[class.error]="email.invalid && email.touched" />
+                <em>
+                    @if (email.errors?.['required'] && email.touched) {
+                    Email is required
+                    }
+                </em>
+                <em>
+                    @if (email.errors?.['email']  && email.touched) {
+                    Must be a valid email format
+                    }
+                </em>
+                <input placeholder="Password" [(ngModel)]="customer().password" name="password_edit" />
+            </div>
+        </section>
+        <section>
+            <nav>Phone</nav>
+            <div class="flex-column" ngModelGroup="phone">
+                <div class="flex-group">
+                    <input placeholder="Phone" [(ngModel)]="customer().phone.phoneNumber" name="phoneNumber_edit" />
+                    <img src="/images/plus-grey-blue.png" class="add" />
+                </div>
+                <div class="radio">
+                    @for (phoneTypeVal of phoneTypes; track phoneTypeVal.title) {
+                    <span>                        
+                        <input type="radio" [value]="phoneTypeVal.value" [(ngModel)]="customer().phone.phoneType"
+                            name="phoneType_edit" />
+                        {{ phoneTypeVal.title }}                        
+                    </span>
+                    }
+                    <!--<input type="radio" value="mobile" [(ngModel)]="customer().phone.phoneType" name="phoneType_edit">
+                    Mobile
+                    <input type="radio" value="work" [(ngModel)]="customer().phone.phoneType" name="phoneType_edit">
+                    Work
+                    <input type="radio" value="other" [(ngModel)]="customer().phone.phoneType" name="phoneType_edit">
+                    Other -->
+                </div>
+            </div>
+        </section>
+        <section>
+            <nav>Address</nav>
+            <div>
+                <div class="address" ngModelGroup="address" #addressGroup="ngModelGroup" 
+                    [class.error]="addressGroup.invalid && addressGroup.dirty">
+                    <div class="flex-group">
+                        <input placeholder="Address" [(ngModel)]="customer().address.streetAddress"
+                            name="streetAddress_edit" required/>
+                        <img src="/images/plus-grey-blue.png" class="add" />
+                    </div>
+                    <input placeholder="City" [(ngModel)]="customer().address.city" name="city_edit" required />
+                    <input placeholder="State/Region" [(ngModel)]="customer().address.state" name="state_edit" required/>
+                    <input placeholder="Zip/Postal Code" [(ngModel)]="customer().address.postalCode"
+                        name="postalCode_edit" required/>
+                    <select [(ngModel)]="customer().address.addressType" name="addressType_edit">
+                        @for (addressType of addressTypes; track addressType.value) {
+                            <option [value]="addressType.value">{{ addressType.title }}</option>
+                        }
+                    </select>
+                    <!--<select [(ngModel)]="customer().address.addressType" name="addressType_edit">
+                        <option value="home">Home</option>
+                        <option value="work">Work</option>
+                        <option value="other">Other</option>
+                    </select>-->
+                </div>
+                @if (addressGroup.invalid && addressGroup.dirty) {
+                    <em>Incomplete Address</em>
+                }
+            </div>            
+        </section>
+        <section>
+            <nav>Notes</nav>
+            <div>
+                <textarea placeholder="Notes" rows="3" [(ngModel)]="customer().notes" name="notes_edit" 
+                    [bspRestrictedWordsValidator]="['spam','advertisement','promo']" #notes="ngModel" [class.error]="notes.invalid"></textarea> 
+                    <!--(customerEditForm.submitted && customerEditForm.controls['notes_edit'].errors?.['restrictedWords']) -->
+                @if (notes.errors?.['restrictedWords']) {
+                    <em class="error">Restricted words found: {{notes.errors?.['restrictedWords']}}</em>
+                }
+            </div>
+        </section>
+        <div class="buttons">
+            <button class="secondary" type="button">Cancel</button>
+            <button class="primary" type="submit" [disabled]="customerEditForm.invalid">Save</button>
+            <button class="saving" disabled>Saving...</button><!-- use ngForm.Submitted property or use the css classes to display the message-->
+        </div>
+    </form>
+</div>

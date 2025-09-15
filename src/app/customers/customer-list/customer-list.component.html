@@ -1,0 +1,82 @@
+<div>
+  <button class="primary image add-contact" routerLink="/customers/edit">
+    <img src="/images/plus-no-circle.png" class="button-image" />
+    Add Contact
+  </button>
+  <h2>
+    Favorite Contacts
+  </h2>
+  <table>
+    <thead>
+      <th>Name</th>
+      <th>Phone</th>
+      <th>Address</th>
+    </thead>
+    <tbody>
+        @if (favoriteContacts.length === 0) {
+      <tr >
+        <td class="center" colspan="3">You have no favorite contacts</td>
+      </tr>
+    }
+     @if (favoriteContacts.length > 0) {
+      <ng-container >
+        @for (contact of favoriteContacts; track contact.id){
+        <tr [routerLink]="['/customers/edit', contact.id]">
+          <td>{{contact.firstName}} {{contact.lastName}}</td>
+          <td>
+            @if (contact.phone) {
+            <span >{{contact.phone.phoneNumber}}</span>
+            }
+          </td>
+          @if (contact.address) {
+          <td>
+            {{contact.address.streetAddress}}, {{contact.address.city}},
+            {{contact.address.state}},
+            {{contact.address.postalCode}}
+          </td>
+            }
+        </tr>
+        }
+      </ng-container>
+    }
+    </tbody>
+  </table>
+  <h2>
+    All Contacts
+  </h2>
+  <table>
+    <thead>
+      <th>Name</th>
+      <th>Phone</th>
+      <th>Address</th>
+    </thead>
+    <tbody>
+        @if ( customers().length===0) {
+      <tr>
+        <td class="center" colspan="3">You have no contacts</td>
+      </tr>
+        }
+        @if ( customers().length>0) {
+      <ng-container>
+        @for (customer of customers(); track customer.id){
+        <tr [routerLink]="['/customers/edit', customer.id]">
+          <td>{{customer.firstName}} {{customer.lastName}}</td>
+          <td>
+          @if (customer.phone) {
+            <span>{{customer.phone.phoneNumber}}</span>
+          }
+          </td>
+          @if (customer.address) {
+          <td>
+            {{customer.address.streetAddress}}, {{customer.address.city}},
+            {{customer.address.state}},
+            {{customer.address.postalCode}}
+          </td>
+            }
+        </tr>
+        }
+      </ng-container>
+        }
+    </tbody>
+  </table>
+</div>
